@@ -14,6 +14,7 @@
 body {
   color: var(--text);
   background-color: var(--base);
+  overflow-x: clip;
 
   transition:
     color var(--fg-transition-duration),
@@ -223,6 +224,17 @@ header {
   z-index: 10;
   width: 100%;
   margin-bottom: 2rem;
+
+  transition:
+    width 0.25s ease,
+    margin-left 0.25s ease,
+    padding-inline 0.25s ease;
+}
+
+header.stuck {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  padding-inline: calc((100vw - 100%) / 2 + 0.8rem);
 }
 
 main ul,
