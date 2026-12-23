@@ -64,3 +64,18 @@ const updateAge = () => {
 };
 
 updateAge();
+
+const header = document.querySelector("header");
+
+if (header) {
+  const updateHeader = () => {
+    header.classList.toggle(
+      "stuck",
+      header.getBoundingClientRect().top <= 0
+    );
+  };
+
+  window.addEventListener("scroll", updateHeader, { passive: true });
+  window.addEventListener("resize", updateHeader);
+  updateHeader();
+}
