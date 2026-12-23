@@ -1,7 +1,7 @@
 ---
 title: "New programming language project"
 author: L. Andrei
-show: true
+show: false
 date: 2026-07-24 23:16
 ---
 
