@@ -629,6 +629,7 @@ header button:focus-visible {
   color: var(--text);
   border: 1px solid var(--base-4);
 
+  font-family: var(--font-theme, var(--font-body));
   font-size: 0.8rem;
   white-space: nowrap;
   opacity: 1;
@@ -646,8 +647,42 @@ header button:focus-visible {
   outline: 1px solid var(--accent);
 }
 
-.theme-option img {
-  filter: var(--theme-icon-filter, none);
+.theme-swatches {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  margin-left: auto;
+}
+
+.theme-swatch {
+  flex-shrink: 0;
+  width: 0.6rem;
+  height: 0.6rem;
+  border: 1px solid var(--base-4);
+}
+
+.theme-swatch.base {
+  background: var(--base);
+}
+
+.theme-swatch.surface {
+  background: var(--base-3);
+}
+
+.theme-swatch.accent {
+  background: var(--accent);
+}
+
+.theme-swatch.red {
+  background: var(--red);
+}
+
+.theme-swatch.green {
+  background: var(--green);
+}
+
+.theme-swatch.complement {
+  background: var(--accent-complementary);
 }
 
 :is(button, a, .term)[data-tooltip] {

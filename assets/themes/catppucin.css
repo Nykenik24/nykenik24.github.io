@@ -24,6 +24,8 @@ colorScheme: dark
 
   --accent-complementary: #f9e2af;
 
+  --font-theme: "JetBrains Mono";
+
   --theme-icon-filter: invert(1);
 
   color-scheme: dark;

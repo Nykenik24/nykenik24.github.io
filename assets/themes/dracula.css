@@ -24,6 +24,8 @@ colorScheme: dark
 
   --accent-complementary: #f1fa8c;
 
+  --font-theme: "Fira Code";
+
   --theme-icon-filter: invert(1);
 
   color-scheme: dark;

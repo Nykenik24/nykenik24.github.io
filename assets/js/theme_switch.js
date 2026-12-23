@@ -14,6 +14,7 @@
   const root = document.documentElement;
 
   const defaultTheme = "dark";
+  const defaultThemeLight = "light";
 
   function getThemeVariables(themeId) {
     const variables = {};
@@ -88,7 +89,10 @@
   }
 
   function resetTheme() {
-    const theme = themes.find(theme => theme.id === defaultTheme);
+    const current = themes.find(theme => theme.id === root.dataset.theme);
+    const colorScheme = current?.colorScheme ?? root.style.colorScheme;
+    const target = colorScheme === "dark" ? defaultTheme : defaultThemeLight;
+    const theme = themes.find(theme => theme.id === target);
 
     if (theme) {
       setTheme(theme);

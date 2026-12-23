@@ -97,8 +97,15 @@
                 data-theme-id="{{ theme.id }}"
                 aria-selected="false"
               >
-                <img src="{{ theme.icon }}" alt="" width="16" height="16">
                 <span>{{ theme.name }}</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
               </button>
             </li>
             {% endfor %}

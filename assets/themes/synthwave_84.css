@@ -24,6 +24,8 @@ colorScheme: dark
 
   --accent-complementary: #fede5d;
 
+  --font-theme: "Share Tech Mono";
+
   --theme-icon-filter: invert(1);
 
   color-scheme: dark;
