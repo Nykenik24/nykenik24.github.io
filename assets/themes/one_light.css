@@ -1,0 +1,32 @@
+/*
+---
+id: one-light
+name: One Light
+icon: /assets/svg/sun.svg
+colorScheme: light
+---
+*/
+
+:root[data-theme="one-light"] {
+  --base: #e5e5e6;
+  --base-2: #fafafa;
+  --base-3: #e8e8ea;
+  --base-4: #c8c8cc;
+
+  --text: #383a42;
+
+  --code: #e8e8ea;
+  --code-text: #4078f2;
+
+  --red: #e45649;
+  --accent: #4078f2;
+  --green: #50a14f;
+
+  --accent-complementary: #c18401;
+
+  --font-theme: "JetBrains Mono";
+
+  --theme-icon-filter: none;
+
+  color-scheme: light;
+}

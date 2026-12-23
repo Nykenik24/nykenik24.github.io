@@ -1,0 +1,32 @@
+/*
+---
+id: catppuccin-latte
+name: Catppuccin Latte
+icon: /assets/svg/cat.svg
+colorScheme: light
+---
+*/
+
+:root[data-theme="catppuccin-latte"] {
+  --base: #e6e9ef;
+  --base-2: #eff1f5;
+  --base-3: #dce0e8;
+  --base-4: #bcc0cc;
+
+  --text: #4c4f69;
+
+  --code: #dce0e8;
+  --code-text: #1e66f5;
+
+  --red: #d20f39;
+  --accent: #1e66f5;
+  --green: #40a02b;
+
+  --accent-complementary: #df8e1d;
+
+  --font-theme: "JetBrains Mono";
+
+  --theme-icon-filter: none;
+
+  color-scheme: light;
+}

@@ -1,0 +1,32 @@
+/*
+---
+id: zenburn
+name: Zenburn
+icon: /assets/svg/coffee.svg
+colorScheme: dark
+---
+*/
+
+:root[data-theme="zenburn"] {
+  --base: #383838;
+  --base-2: #3f3f3f;
+  --base-3: #4b4b4b;
+  --base-4: #5e5e5e;
+
+  --text: #dcdccc;
+
+  --code: #4b4b4b;
+  --code-text: #8cd0d3;
+
+  --red: #cc9393;
+  --accent: #8cd0d3;
+  --green: #7f9f7f;
+
+  --accent-complementary: #f0dfaf;
+
+  --font-theme: "IBM Plex Mono";
+
+  --theme-icon-filter: invert(1);
+
+  color-scheme: dark;
+}

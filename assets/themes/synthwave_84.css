@@ -1,0 +1,32 @@
+/*
+---
+id: synthwave-84
+name: Synthwave '84
+icon: /assets/svg/sparkles.svg
+colorScheme: dark
+---
+*/
+
+:root[data-theme="synthwave-84"] {
+  --base: #1a1025;
+  --base-2: #241b2f;
+  --base-3: #34294f;
+  --base-4: #4f3d7a;
+
+  --text: #f0e6ff;
+
+  --code: #34294f;
+  --code-text: #36f9f6;
+
+  --red: #fe4450;
+  --accent: #ff7edb;
+  --green: #72f1b8;
+
+  --accent-complementary: #fede5d;
+
+  --font-theme: "Share Tech Mono";
+
+  --theme-icon-filter: invert(1);
+
+  color-scheme: dark;
+}

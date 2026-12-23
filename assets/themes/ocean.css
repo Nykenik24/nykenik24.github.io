@@ -24,6 +24,8 @@ colorScheme: dark
 
   --accent-complementary: #f2c14e;
 
+  --font-theme: "IBM Plex Mono";
+
   --theme-icon-filter: invert(1);
 
   color-scheme: dark;

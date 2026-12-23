@@ -1,0 +1,32 @@
+/*
+---
+id: one-dark
+name: One Dark
+icon: /assets/svg/moon.svg
+colorScheme: dark
+---
+*/
+
+:root[data-theme="one-dark"] {
+  --base: #21252b;
+  --base-2: #282c34;
+  --base-3: #333842;
+  --base-4: #4b5263;
+
+  --text: #abb2bf;
+
+  --code: #2c313a;
+  --code-text: #61afef;
+
+  --red: #e06c75;
+  --accent: #61afef;
+  --green: #98c379;
+
+  --accent-complementary: #e5c07b;
+
+  --font-theme: "JetBrains Mono";
+
+  --theme-icon-filter: invert(1);
+
+  color-scheme: dark;
+}

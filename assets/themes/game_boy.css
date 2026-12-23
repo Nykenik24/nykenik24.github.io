@@ -1,0 +1,32 @@
+/*
+---
+id: game-boy
+name: Game Boy
+icon: /assets/svg/terminal.svg
+colorScheme: dark
+---
+*/
+
+:root[data-theme="game-boy"] {
+  --base: #0b2b0b;
+  --base-2: #0f380f;
+  --base-3: #1f5a1f;
+  --base-4: #306230;
+
+  --text: #9bbc0f;
+
+  --code: #1f5a1f;
+  --code-text: #8bac0f;
+
+  --red: #8bac0f;
+  --accent: #9bbc0f;
+  --green: #9bbc0f;
+
+  --accent-complementary: #8bac0f;
+
+  --font-theme: "VT323";
+
+  --theme-icon-filter: invert(1);
+
+  color-scheme: dark;
+}

@@ -1,0 +1,32 @@
+/*
+---
+id: catppuccin-frappe
+name: Catppuccin Frappé
+icon: /assets/svg/cat.svg
+colorScheme: dark
+---
+*/
+
+:root[data-theme="catppuccin-frappe"] {
+  --base: #292c3c;
+  --base-2: #303446;
+  --base-3: #414559;
+  --base-4: #626880;
+
+  --text: #c6d0f5;
+
+  --code: #414559;
+  --code-text: #8caaee;
+
+  --red: #e78284;
+  --accent: #8caaee;
+  --green: #a6d189;
+
+  --accent-complementary: #e5c890;
+
+  --font-theme: "JetBrains Mono";
+
+  --theme-icon-filter: invert(1);
+
+  color-scheme: dark;
+}

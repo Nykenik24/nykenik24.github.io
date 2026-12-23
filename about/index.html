@@ -7,12 +7,41 @@
 	<title>Andrei's corner</title>
 	
 
+  <script>
+    const themes = [{"id":"amoled","name":"Amoled","icon":"/assets/svg/circle.svg","colorScheme":"dark","file":"amoled.css"},{"id":"tboi-angel","name":"Isaac Angel Room","icon":"/assets/images/tboi_angel.webp","colorScheme":"dark","file":"angel_saac.css"},{"id":"ayu-dark","name":"Ayu Dark","icon":"/assets/svg/circuit.svg","colorScheme":"dark","file":"ayu_dark.css"},{"id":"ayu-light","name":"Ayu Light","icon":"/assets/svg/sun.svg","colorScheme":"light","file":"ayu_light.css"},{"id":"ayu-mirage","name":"Ayu Mirage","icon":"/assets/svg/sun.svg","colorScheme":"dark","file":"ayu_mirage.css"},{"id":"catppuccin-frappe","name":"Catppuccin Frappé","icon":"/assets/svg/cat.svg","colorScheme":"dark","file":"catppuccin_frappe.css"},{"id":"catppuccin-latte","name":"Catppuccin Latte","icon":"/assets/svg/cat.svg","colorScheme":"light","file":"catppuccin_latte.css"},{"id":"catppuccin-macchiato","name":"Catppuccin Macchiato","icon":"/assets/svg/cat.svg","colorScheme":"dark","file":"catppuccin_macchiato.css"},{"id":"catppuccin","name":"Catppucin Moccha","icon":"/assets/svg/cat.svg","colorScheme":"dark","file":"catppucin.css"},{"id":"coffee","name":"Coffee","icon":"/assets/svg/coffee.svg","colorScheme":"dark","file":"coffee.css"},{"id":"cyberpunk","name":"Cyberpunk","icon":"/assets/svg/circuit.svg","colorScheme":"dark","file":"cyberpunk.css"},{"id":"dark","name":"Default","icon":"/assets/svg/moon.svg","colorScheme":"dark","file":"dark.css"},{"id":"tboi-devil","name":"Isaac Devil Room","icon":"/assets/images/tboi_black_heart.webp","colorScheme":"dark","file":"devil_saac.css"},{"id":"dracula","name":"Dracula","icon":"/assets/svg/bat.svg","colorScheme":"dark","file":"dracula.css"},{"id":"everforest","name":"Everforest","icon":"/assets/svg/forest.svg","colorScheme":"dark","file":"everforest.css"},{"id":"game-boy","name":"Game Boy","icon":"/assets/svg/terminal.svg","colorScheme":"dark","file":"game_boy.css"},{"id":"github-dark","name":"GitHub Dark","icon":"/assets/svg/github.svg","colorScheme":"dark","file":"github-dark.css"},{"id":"gruvbox","name":"Gruvbox","icon":"/assets/svg/box.svg","colorScheme":"dark","file":"gruvbox.css"},{"id":"gruvbox-light","name":"Gruvbox Light","icon":"/assets/svg/box.svg","colorScheme":"light","file":"gruvbox_light.css"},{"id":"guacamoled","name":"Guacamoled","icon":"/assets/svg/circle.svg","colorScheme":"dark","file":"guacamoled.css"},{"id":"high-contrast","name":"High Contrast","icon":"/assets/svg/contrast.svg","colorScheme":"dark","file":"high-contrast.css"},{"id":"kanagawa-dragon","name":"Kanagawa Dragon","icon":"/assets/svg/sparkles.svg","colorScheme":"dark","file":"kanagawa_dragon.css"},{"id":"kanagawa-lotus","name":"Kanagawa Lotus","icon":"/assets/svg/japanese.svg","colorScheme":"light","file":"kanagawa_lotus.css"},{"id":"kanagawa-wave","name":"Kanagawa Wave","icon":"/assets/svg/wave.svg","colorScheme":"dark","file":"kanagawa_wave.css"},{"id":"light","name":"Default (light)","icon":"/assets/svg/sun.svg","colorScheme":"light","file":"light.css"},{"id":"monokai","name":"Monokai","icon":"/assets/svg/asterisk.svg","colorScheme":"dark","file":"monokai.css"},{"id":"nord","name":"Nord","icon":"/assets/svg/snowflake.svg","colorScheme":"dark","file":"nord.css"},{"id":"ocean","name":"Ocean","icon":"/assets/svg/wave.svg","colorScheme":"dark","file":"ocean.css"},{"id":"one-dark","name":"One Dark","icon":"/assets/svg/moon.svg","colorScheme":"dark","file":"one_dark.css"},{"id":"one-light","name":"One Light","icon":"/assets/svg/sun.svg","colorScheme":"light","file":"one_light.css"},{"id":"paper","name":"Paper","icon":"/assets/svg/ink.svg","colorScheme":"light","file":"paper.css"},{"id":"rose-pine-dawn","name":"Rosé Pine Dawn","icon":"/assets/svg/rose.svg","colorScheme":"light","file":"rose_pine_dawn.css"},{"id":"rose-pine-moon","name":"Rose Piné Moon","icon":"/assets/svg/rose.svg","colorScheme":"dark","file":"rosepine-moon.css"},{"id":"tboi","name":"Isaac","icon":"/assets/images/tboi_heart.webp","colorScheme":"dark","file":"saac.css"},{"id":"snazzy","name":"Snazzy","icon":"/assets/svg/sparkles.svg","colorScheme":"dark","file":"snazzy.css"},{"id":"solarized","name":"Solarized","icon":"/assets/svg/solarized.svg","colorScheme":"dark","file":"solarized.css"},{"id":"solarized-light","name":"Solarized Light","icon":"/assets/svg/solarized.svg","colorScheme":"light","file":"solarized_light.css"},{"id":"sweet","name":"Sweet","icon":"/assets/svg/cake.svg","colorScheme":"dark","file":"sweet.css"},{"id":"synthwave-84","name":"Synthwave '84","icon":"/assets/svg/sparkles.svg","colorScheme":"dark","file":"synthwave_84.css"},{"id":"terminal","name":"Terminal","icon":"/assets/svg/terminal.svg","colorScheme":"dark","file":"terminal.css"},{"id":"tokyo-night","name":"Tokyo Night","icon":"/assets/svg/japanese.svg","colorScheme":"dark","file":"tokyo-night.css"},{"id":"tokyo-night-storm","name":"Tokyo Night Storm","icon":"/assets/svg/japanese.svg","colorScheme":"dark","file":"tokyo_night_storm.css"},{"id":"zenburn","name":"Zenburn","icon":"/assets/svg/coffee.svg","colorScheme":"dark","file":"zenburn.css"}];
+  </script>
+  <script>
+    (() => {
+      const saved = localStorage.getItem("theme");
+      const theme = themes.find(t => t.id === saved)
+        ?? themes.find(t => t.id === "dark")
+        ?? themes[0];
+      const root = document.documentElement;
+
+      root.dataset.theme = theme.id;
+      root.style.colorScheme = theme.colorScheme;
+      root.dataset.font = localStorage.getItem("font") ?? "default";
+    })();
+  </script>
+
   <link rel="stylesheet" href="/assets/css/main.css">
 
   
   <link rel="stylesheet" href="/assets/themes/amoled.css">
   
   <link rel="stylesheet" href="/assets/themes/angel_saac.css">
+  
+  <link rel="stylesheet" href="/assets/themes/ayu_dark.css">
+  
+  <link rel="stylesheet" href="/assets/themes/ayu_light.css">
+  
+  <link rel="stylesheet" href="/assets/themes/ayu_mirage.css">
+  
+  <link rel="stylesheet" href="/assets/themes/catppuccin_frappe.css">
+  
+  <link rel="stylesheet" href="/assets/themes/catppuccin_latte.css">
+  
+  <link rel="stylesheet" href="/assets/themes/catppuccin_macchiato.css">
   
   <link rel="stylesheet" href="/assets/themes/catppucin.css">
   
@@ -28,21 +57,39 @@
   
   <link rel="stylesheet" href="/assets/themes/everforest.css">
   
+  <link rel="stylesheet" href="/assets/themes/game_boy.css">
+  
   <link rel="stylesheet" href="/assets/themes/github-dark.css">
   
   <link rel="stylesheet" href="/assets/themes/gruvbox.css">
+  
+  <link rel="stylesheet" href="/assets/themes/gruvbox_light.css">
   
   <link rel="stylesheet" href="/assets/themes/guacamoled.css">
   
   <link rel="stylesheet" href="/assets/themes/high-contrast.css">
   
+  <link rel="stylesheet" href="/assets/themes/kanagawa_dragon.css">
+  
+  <link rel="stylesheet" href="/assets/themes/kanagawa_lotus.css">
+  
+  <link rel="stylesheet" href="/assets/themes/kanagawa_wave.css">
+  
   <link rel="stylesheet" href="/assets/themes/light.css">
+  
+  <link rel="stylesheet" href="/assets/themes/monokai.css">
   
   <link rel="stylesheet" href="/assets/themes/nord.css">
   
   <link rel="stylesheet" href="/assets/themes/ocean.css">
   
+  <link rel="stylesheet" href="/assets/themes/one_dark.css">
+  
+  <link rel="stylesheet" href="/assets/themes/one_light.css">
+  
   <link rel="stylesheet" href="/assets/themes/paper.css">
+  
+  <link rel="stylesheet" href="/assets/themes/rose_pine_dawn.css">
   
   <link rel="stylesheet" href="/assets/themes/rosepine-moon.css">
   
@@ -52,19 +99,24 @@
   
   <link rel="stylesheet" href="/assets/themes/solarized.css">
   
+  <link rel="stylesheet" href="/assets/themes/solarized_light.css">
+  
   <link rel="stylesheet" href="/assets/themes/sweet.css">
+  
+  <link rel="stylesheet" href="/assets/themes/synthwave_84.css">
   
   <link rel="stylesheet" href="/assets/themes/terminal.css">
   
   <link rel="stylesheet" href="/assets/themes/tokyo-night.css">
   
+  <link rel="stylesheet" href="/assets/themes/tokyo_night_storm.css">
+  
+  <link rel="stylesheet" href="/assets/themes/zenburn.css">
+  
 
   <script src="/assets/js/main.js" defer></script>
   <script src="/assets/js/theme_switch.js" defer></script>
   <script src="/assets/js/dyslexic.js" defer></script>
-  <script>
-    const themes = [{"id":"amoled","name":"Amoled","icon":"/assets/svg/circle.svg","colorScheme":"dark","file":"amoled.css"},{"id":"tboi-angel","name":"Isaac Angel Room","icon":"/assets/images/tboi_angel.webp","colorScheme":"dark","file":"angel_saac.css"},{"id":"catppuccin","name":"Catppucin Moccha","icon":"/assets/svg/cat.svg","colorScheme":"dark","file":"catppucin.css"},{"id":"coffee","name":"Coffee","icon":"/assets/svg/coffee.svg","colorScheme":"dark","file":"coffee.css"},{"id":"cyberpunk","name":"Cyberpunk","icon":"/assets/svg/circuit.svg","colorScheme":"dark","file":"cyberpunk.css"},{"id":"dark","name":"Default","icon":"/assets/svg/moon.svg","colorScheme":"dark","file":"dark.css"},{"id":"tboi-devil","name":"Isaac Devil Room","icon":"/assets/images/tboi_black_heart.webp","colorScheme":"dark","file":"devil_saac.css"},{"id":"dracula","name":"Dracula","icon":"/assets/svg/bat.svg","colorScheme":"dark","file":"dracula.css"},{"id":"everforest","name":"Everforest","icon":"/assets/svg/forest.svg","colorScheme":"dark","file":"everforest.css"},{"id":"github-dark","name":"GitHub Dark","icon":"/assets/svg/github.svg","colorScheme":"dark","file":"github-dark.css"},{"id":"gruvbox","name":"Gruvbox","icon":"/assets/svg/box.svg","colorScheme":"dark","file":"gruvbox.css"},{"id":"guacamoled","name":"Guacamoled","icon":"/assets/svg/circle.svg","colorScheme":"dark","file":"guacamoled.css"},{"id":"high-contrast","name":"High Contrast","icon":"/assets/svg/contrast.svg","colorScheme":"dark","file":"high-contrast.css"},{"id":"light","name":"Default (light)","icon":"/assets/svg/sun.svg","colorScheme":"light","file":"light.css"},{"id":"nord","name":"Nord","icon":"/assets/svg/snowflake.svg","colorScheme":"dark","file":"nord.css"},{"id":"ocean","name":"Ocean","icon":"/assets/svg/wave.svg","colorScheme":"dark","file":"ocean.css"},{"id":"paper","name":"Paper","icon":"/assets/svg/ink.svg","colorScheme":"light","file":"paper.css"},{"id":"rose-pine-moon","name":"Rose Piné Moon","icon":"/assets/svg/rose.svg","colorScheme":"dark","file":"rosepine-moon.css"},{"id":"tboi","name":"Isaac","icon":"/assets/images/tboi_heart.webp","colorScheme":"dark","file":"saac.css"},{"id":"snazzy","name":"Snazzy","icon":"/assets/svg/sparkles.svg","colorScheme":"dark","file":"snazzy.css"},{"id":"solarized","name":"Solarized","icon":"/assets/svg/solarized.svg","colorScheme":"dark","file":"solarized.css"},{"id":"sweet","name":"Sweet","icon":"/assets/svg/cake.svg","colorScheme":"dark","file":"sweet.css"},{"id":"terminal","name":"Terminal","icon":"/assets/svg/terminal.svg","colorScheme":"dark","file":"terminal.css"},{"id":"tokyo-night","name":"Tokyo Night","icon":"/assets/svg/japanese.svg","colorScheme":"dark","file":"tokyo-night.css"}];
-  </script>
 
   <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/base16/mocha.min.css"> -->
 	<link rel="stylesheet" href="/assets/css/hjs.css">
@@ -82,20 +134,629 @@
 
       <div class="header-right">
       <div class="theme-switcher">
-        <button id="theme-prev" title="Previous theme" aria-label="Previous theme">
-          <span>◀</span>
+        <button id="theme-reset" data-tooltip="Reset theme" aria-label="Reset theme">
+          <span aria-hidden="true">↺</span>
         </button>
 
-        <button id="theme-reset" title="Reset theme">
-          <img id="theme-icon" alt="" width="20" height="20">
+        <button id="theme-surprise" data-tooltip="Random theme" aria-label="Surprise me with a random theme">
+          <img src="/assets/svg/dice.svg" alt="" width="20" height="20">
         </button>
-        <span id="theme-name"></span>
 
-        <button id="theme-next" title="Next theme" aria-label="Next theme">
-          <span>▶</span>
-        </button>
+        <div class="theme-dropdown">
+          <button id="theme-toggle" class="theme-dropdown-toggle" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <img id="theme-current-icon" alt="" width="16" height="16">
+            <span id="theme-current-name"></span>
+            <span class="theme-arrow">▾</span>
+          </button>
+
+          <ul id="theme-menu" class="theme-menu" role="listbox" aria-label="Theme" hidden>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="amoled" aria-selected="false">
+                <span>Amoled</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="tboi-angel" aria-selected="false">
+                <span>Isaac Angel Room</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="ayu-dark" aria-selected="false">
+                <span>Ayu Dark</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="ayu-light" aria-selected="false">
+                <span>Ayu Light</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="ayu-mirage" aria-selected="false">
+                <span>Ayu Mirage</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="catppuccin-frappe" aria-selected="false">
+                <span>Catppuccin Frappé</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="catppuccin-latte" aria-selected="false">
+                <span>Catppuccin Latte</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="catppuccin-macchiato" aria-selected="false">
+                <span>Catppuccin Macchiato</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="catppuccin" aria-selected="false">
+                <span>Catppucin Moccha</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="coffee" aria-selected="false">
+                <span>Coffee</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="cyberpunk" aria-selected="false">
+                <span>Cyberpunk</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="dark" aria-selected="false">
+                <span>Default</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="tboi-devil" aria-selected="false">
+                <span>Isaac Devil Room</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="dracula" aria-selected="false">
+                <span>Dracula</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="everforest" aria-selected="false">
+                <span>Everforest</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="game-boy" aria-selected="false">
+                <span>Game Boy</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="github-dark" aria-selected="false">
+                <span>GitHub Dark</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="gruvbox" aria-selected="false">
+                <span>Gruvbox</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="gruvbox-light" aria-selected="false">
+                <span>Gruvbox Light</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="guacamoled" aria-selected="false">
+                <span>Guacamoled</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="high-contrast" aria-selected="false">
+                <span>High Contrast</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="kanagawa-dragon" aria-selected="false">
+                <span>Kanagawa Dragon</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="kanagawa-lotus" aria-selected="false">
+                <span>Kanagawa Lotus</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="kanagawa-wave" aria-selected="false">
+                <span>Kanagawa Wave</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="light" aria-selected="false">
+                <span>Default (light)</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="monokai" aria-selected="false">
+                <span>Monokai</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="nord" aria-selected="false">
+                <span>Nord</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="ocean" aria-selected="false">
+                <span>Ocean</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="one-dark" aria-selected="false">
+                <span>One Dark</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="one-light" aria-selected="false">
+                <span>One Light</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="paper" aria-selected="false">
+                <span>Paper</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="rose-pine-dawn" aria-selected="false">
+                <span>Rosé Pine Dawn</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="rose-pine-moon" aria-selected="false">
+                <span>Rose Piné Moon</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="tboi" aria-selected="false">
+                <span>Isaac</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="snazzy" aria-selected="false">
+                <span>Snazzy</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="solarized" aria-selected="false">
+                <span>Solarized</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="solarized-light" aria-selected="false">
+                <span>Solarized Light</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="sweet" aria-selected="false">
+                <span>Sweet</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="synthwave-84" aria-selected="false">
+                <span>Synthwave &#39;84</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="terminal" aria-selected="false">
+                <span>Terminal</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="tokyo-night" aria-selected="false">
+                <span>Tokyo Night</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="tokyo-night-storm" aria-selected="false">
+                <span>Tokyo Night Storm</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+            <li role="none">
+              <button class="theme-option" type="button" role="option" data-theme-id="zenburn" aria-selected="false">
+                <span>Zenburn</span>
+                <span class="theme-swatches" aria-hidden="true">
+                  <span class="theme-swatch base"></span>
+                  <span class="theme-swatch surface"></span>
+                  <span class="theme-swatch accent"></span>
+                  <span class="theme-swatch red"></span>
+                  <span class="theme-swatch green"></span>
+                  <span class="theme-swatch complement"></span>
+                </span>
+              </button>
+            </li>
+            
+          </ul>
+        </div>
       </div>
-      <button id="font-toggle" aria-label="Toggle OpenDyslexic" title="Toggle OpenDyslexic">
+      <button id="font-toggle" aria-label="Toggle OpenDyslexic" data-tooltip="Toggle OpenDyslexic">
         Aa
       </button>
 
@@ -115,7 +776,7 @@
 	<h1 id="salutations%2C-stranger." tabindex="-1"><a class="header-anchor" href="#salutations%2C-stranger.">Salutations, stranger.</a></h1>
 <p>I am <strong>Luca Andrei</strong> (a.k.a <em>Nykenik24</em>), a hobby programmer mostly working with C.</p>
 <ul>
-<li>Age: <a class="my-age">14.67088858220528</a>.</li>
+<li>Age: <a class="my-age">14.671037607877974</a>.</li>
 <li>Location: somewhere in Spain.</li>
 </ul>
 <p>I love to build open-source software to the degree you could say I crave for it. I think some of the best applications are completely community-driven FOSS. That’s why most of the projects I make, if not all, are completely Free and Open-Source usually uploaded to <a href="https://github.com/Nykenik24">GitHub</a> or, more recently, <a href="https://codeberg.org/nykenik24">Codeberg</a>.</p>

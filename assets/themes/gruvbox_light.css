@@ -1,0 +1,32 @@
+/*
+---
+id: gruvbox-light
+name: Gruvbox Light
+icon: /assets/svg/box.svg
+colorScheme: light
+---
+*/
+
+:root[data-theme="gruvbox-light"] {
+  --base: #ebdbb2;
+  --base-2: #fbf1c7;
+  --base-3: #f2e5bc;
+  --base-4: #d5c4a1;
+
+  --text: #3c3836;
+
+  --code: #f2e5bc;
+  --code-text: #076678;
+
+  --red: #9d0006;
+  --accent: #076678;
+  --green: #79740e;
+
+  --accent-complementary: #b57614;
+
+  --font-theme: "Fira Code";
+
+  --theme-icon-filter: none;
+
+  color-scheme: light;
+}

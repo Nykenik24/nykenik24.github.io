@@ -1,0 +1,32 @@
+/*
+---
+id: solarized-light
+name: Solarized Light
+icon: /assets/svg/solarized.svg
+colorScheme: light
+---
+*/
+
+:root[data-theme="solarized-light"] {
+  --base: #eee8d5;
+  --base-2: #fdf6e3;
+  --base-3: #e4ddc8;
+  --base-4: #93a1a1;
+
+  --text: #586e75;
+
+  --code: #e4ddc8;
+  --code-text: #268bd2;
+
+  --red: #dc322f;
+  --accent: #268bd2;
+  --green: #859900;
+
+  --accent-complementary: #cb4b16;
+
+  --font-theme: "IBM Plex Mono";
+
+  --theme-icon-filter: none;
+
+  color-scheme: light;
+}

@@ -24,6 +24,8 @@ colorScheme: dark
 
   --accent-complementary: #ffe600;
 
+  --font-theme: "Space Mono";
+
   --theme-icon-filter: invert(1);
 
   color-scheme: dark;

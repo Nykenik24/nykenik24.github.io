@@ -1,0 +1,32 @@
+/*
+---
+id: monokai
+name: Monokai
+icon: /assets/svg/asterisk.svg
+colorScheme: dark
+---
+*/
+
+:root[data-theme="monokai"] {
+  --base: #1e1f1c;
+  --base-2: #272822;
+  --base-3: #33342e;
+  --base-4: #49483e;
+
+  --text: #f8f8f2;
+
+  --code: #33342e;
+  --code-text: #66d9ef;
+
+  --red: #f92672;
+  --accent: #66d9ef;
+  --green: #a6e22e;
+
+  --accent-complementary: #e6db74;
+
+  --font-theme: "Fira Code";
+
+  --theme-icon-filter: invert(1);
+
+  color-scheme: dark;
+}

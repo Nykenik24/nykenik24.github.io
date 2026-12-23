@@ -1,0 +1,32 @@
+/*
+---
+id: ayu-dark
+name: Ayu Dark
+icon: /assets/svg/circuit.svg
+colorScheme: dark
+---
+*/
+
+:root[data-theme="ayu-dark"] {
+  --base: #0a0d12;
+  --base-2: #0b0e14;
+  --base-3: #1a1f29;
+  --base-4: #2d3640;
+
+  --text: #bfbdb6;
+
+  --code: #1a1f29;
+  --code-text: #39bae6;
+
+  --red: #f07178;
+  --accent: #59c2ff;
+  --green: #aad94c;
+
+  --accent-complementary: #e6b450;
+
+  --font-theme: "JetBrains Mono";
+
+  --theme-icon-filter: invert(1);
+
+  color-scheme: dark;
+}

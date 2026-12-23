@@ -1,0 +1,32 @@
+/*
+---
+id: kanagawa-wave
+name: Kanagawa Wave
+icon: /assets/svg/wave.svg
+colorScheme: dark
+---
+*/
+
+:root[data-theme="kanagawa-wave"] {
+  --base: #16161d;
+  --base-2: #1f1f28;
+  --base-3: #2a2a37;
+  --base-4: #54546d;
+
+  --text: #dcd7ba;
+
+  --code: #2a2a37;
+  --code-text: #7e9cd8;
+
+  --red: #e82424;
+  --accent: #7e9cd8;
+  --green: #98bb6c;
+
+  --accent-complementary: #e6c384;
+
+  --font-theme: "Fira Code";
+
+  --theme-icon-filter: invert(1);
+
+  color-scheme: dark;
+}
