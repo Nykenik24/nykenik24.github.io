@@ -9,6 +9,23 @@
 	<title>{{ site.title | safe }}</title>
 	{% endif %}
 
+  <script>
+    const themes = {{ collections.themes | dump | safe }};
+  </script>
+  <script>
+    (() => {
+      const saved = localStorage.getItem("theme");
+      const theme = themes.find(t => t.id === saved)
+        ?? themes.find(t => t.id === "dark")
+        ?? themes[0];
+      const root = document.documentElement;
+
+      root.dataset.theme = theme.id;
+      root.style.colorScheme = theme.colorScheme;
+      root.dataset.font = localStorage.getItem("font") ?? "default";
+    })();
+  </script>
+
   <link rel="stylesheet" href="{{ "/assets/css/main.css" | url }}">
 
   {% for theme in collections.themes %}
@@ -18,9 +35,6 @@
   <script src="/assets/js/main.js" defer></script>
   <script src="/assets/js/theme_switch.js" defer></script>
   <script src="/assets/js/dyslexic.js" defer></script>
-  <script>
-    const themes = {{ collections.themes | dump | safe }};
-  </script>
 
   <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/base16/mocha.min.css"> -->
 	<link rel="stylesheet" href="{{ "/assets/css/hjs.css" | url}}">
