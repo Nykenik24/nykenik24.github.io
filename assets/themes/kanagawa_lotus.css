@@ -1,0 +1,30 @@
+/*
+---
+id: kanagawa-lotus
+name: Kanagawa Lotus
+icon: /assets/svg/japanese.svg
+colorScheme: light
+---
+*/
+
+:root[data-theme="kanagawa-lotus"] {
+  --base: #e5ddb0;
+  --base-2: #f2ecbc;
+  --base-3: #e7e0b8;
+  --base-4: #c9c2a0;
+
+  --text: #43436c;
+
+  --code: #e5ddb0;
+  --code-text: #4d699b;
+
+  --red: #c84053;
+  --accent: #4d699b;
+  --green: #6f894e;
+
+  --accent-complementary: #de9800;
+
+  --theme-icon-filter: none;
+
+  color-scheme: light;
+}

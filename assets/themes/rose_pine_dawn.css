@@ -1,0 +1,30 @@
+/*
+---
+id: rose-pine-dawn
+name: Rosé Pine Dawn
+icon: /assets/svg/rose.svg
+colorScheme: light
+---
+*/
+
+:root[data-theme="rose-pine-dawn"] {
+  --base: #f2e9e1;
+  --base-2: #fffaf3;
+  --base-3: #ebe5df;
+  --base-4: #dfd8d2;
+
+  --text: #575279;
+
+  --code: #ebe5df;
+  --code-text: #286983;
+
+  --red: #b4637a;
+  --accent: #286983;
+  --green: #56949f;
+
+  --accent-complementary: #ea9d34;
+
+  --theme-icon-filter: none;
+
+  color-scheme: light;
+}

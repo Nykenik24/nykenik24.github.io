@@ -1,0 +1,30 @@
+/*
+---
+id: tokyo-night-storm
+name: Tokyo Night Storm
+icon: /assets/svg/japanese.svg
+colorScheme: dark
+---
+*/
+
+:root[data-theme="tokyo-night-storm"] {
+  --base: #1f2335;
+  --base-2: #24283b;
+  --base-3: #2f3549;
+  --base-4: #414868;
+
+  --text: #c0caf5;
+
+  --code: #2f3549;
+  --code-text: #7dcfff;
+
+  --red: #f7768e;
+  --accent: #7aa2f7;
+  --green: #9ece6a;
+
+  --accent-complementary: #e0af68;
+
+  --theme-icon-filter: invert(1);
+
+  color-scheme: dark;
+}

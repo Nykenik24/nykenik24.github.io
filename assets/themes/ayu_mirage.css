@@ -1,0 +1,30 @@
+/*
+---
+id: ayu-mirage
+name: Ayu Mirage
+icon: /assets/svg/sun.svg
+colorScheme: dark
+---
+*/
+
+:root[data-theme="ayu-mirage"] {
+  --base: #1a1f29;
+  --base-2: #1f2430;
+  --base-3: #2a303e;
+  --base-4: #3f4858;
+
+  --text: #cccac2;
+
+  --code: #2a303e;
+  --code-text: #73d0ff;
+
+  --red: #f28779;
+  --accent: #73d0ff;
+  --green: #d5ff80;
+
+  --accent-complementary: #ffd173;
+
+  --theme-icon-filter: invert(1);
+
+  color-scheme: dark;
+}

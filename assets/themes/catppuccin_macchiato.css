@@ -1,0 +1,30 @@
+/*
+---
+id: catppuccin-macchiato
+name: Catppuccin Macchiato
+icon: /assets/svg/cat.svg
+colorScheme: dark
+---
+*/
+
+:root[data-theme="catppuccin-macchiato"] {
+  --base: #1e2030;
+  --base-2: #24273a;
+  --base-3: #363a4f;
+  --base-4: #5b6078;
+
+  --text: #cad3f5;
+
+  --code: #363a4f;
+  --code-text: #8aadf4;
+
+  --red: #ed8796;
+  --accent: #8aadf4;
+  --green: #a6da95;
+
+  --accent-complementary: #eed49f;
+
+  --theme-icon-filter: invert(1);
+
+  color-scheme: dark;
+}

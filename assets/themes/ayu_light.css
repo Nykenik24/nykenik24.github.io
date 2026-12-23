@@ -1,0 +1,30 @@
+/*
+---
+id: ayu-light
+name: Ayu Light
+icon: /assets/svg/sun.svg
+colorScheme: light
+---
+*/
+
+:root[data-theme="ayu-light"] {
+  --base: #f0f0f2;
+  --base-2: #fafafa;
+  --base-3: #ebebee;
+  --base-4: #c7c7cc;
+
+  --text: #5c6166;
+
+  --code: #ebebee;
+  --code-text: #399ee6;
+
+  --red: #f07178;
+  --accent: #399ee6;
+  --green: #86b300;
+
+  --accent-complementary: #fa8d3e;
+
+  --theme-icon-filter: none;
+
+  color-scheme: light;
+}

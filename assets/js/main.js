@@ -57,7 +57,7 @@ const updateAge = () => {
 
   elements.forEach((e) => {
     e.textContent = `${decades} ${singOrPlural(decades, "decade")}, ${years - (decades * 10)} years, ${months} ${singOrPlural(months, "month")}, ${weeks} ${singOrPlural(weeks, "week")}, ${days} ${singOrPlural(days, "day")}, ${hours} ${singOrPlural(hours, "hour")}, ${minutes} ${singOrPlural(minutes, "minute")} and ${seconds} ${singOrPlural(seconds, "second")}`;
-    e.title = `${daysLeft} ${singOrPlural(daysLeft, "day")} until next birthday`;
+    e.dataset.tooltip = `${daysLeft} ${singOrPlural(daysLeft, "day")} until next birthday`;
   });
 
   requestAnimationFrame(updateAge);

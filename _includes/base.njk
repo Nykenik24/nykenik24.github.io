@@ -39,29 +39,57 @@
       <div class="header-right">
       <div class="theme-switcher">
         <button
-          id="theme-prev"
-          data-tooltip="Previous theme"
-          aria-label="Previous theme"
-        >
-          <span>◀</span>
-        </button>
-
-        <button
           id="theme-reset"
           data-tooltip="Reset theme"
           aria-label="Reset theme"
         >
-          <img id="theme-icon" alt="" width="20" height="20">
+          <span aria-hidden="true">↺</span>
         </button>
-        <span id="theme-name"></span>
 
         <button
-          id="theme-next"
-          data-tooltip="Next theme"
-          aria-label="Next theme"
+          id="theme-surprise"
+          data-tooltip="Random theme"
+          aria-label="Surprise me with a random theme"
         >
-          <span>▶</span>
+          <img src="/assets/svg/dice.svg" alt="" width="20" height="20">
         </button>
+
+        <div class="theme-dropdown">
+          <button
+            id="theme-toggle"
+            class="theme-dropdown-toggle"
+            type="button"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+          >
+            <img id="theme-current-icon" alt="" width="16" height="16">
+            <span id="theme-current-name"></span>
+            <span class="theme-arrow">▾</span>
+          </button>
+
+          <ul
+            id="theme-menu"
+            class="theme-menu"
+            role="listbox"
+            aria-label="Theme"
+            hidden
+          >
+            {% for theme in collections.themes %}
+            <li role="none">
+              <button
+                class="theme-option"
+                type="button"
+                role="option"
+                data-theme-id="{{ theme.id }}"
+                aria-selected="false"
+              >
+                <img src="{{ theme.icon }}" alt="" width="16" height="16">
+                <span>{{ theme.name }}</span>
+              </button>
+            </li>
+            {% endfor %}
+          </ul>
+        </div>
       </div>
       <button
         id="font-toggle"

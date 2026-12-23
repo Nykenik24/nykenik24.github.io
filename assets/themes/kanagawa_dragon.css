@@ -1,0 +1,30 @@
+/*
+---
+id: kanagawa-dragon
+name: Kanagawa Dragon
+icon: /assets/svg/sparkles.svg
+colorScheme: dark
+---
+*/
+
+:root[data-theme="kanagawa-dragon"] {
+  --base: #12120f;
+  --base-2: #181616;
+  --base-3: #282727;
+  --base-4: #393836;
+
+  --text: #c5c9c5;
+
+  --code: #282727;
+  --code-text: #8ba4b0;
+
+  --red: #c4746e;
+  --accent: #8ba4b0;
+  --green: #8a9a7b;
+
+  --accent-complementary: #c4b28a;
+
+  --theme-icon-filter: invert(1);
+
+  color-scheme: dark;
+}
