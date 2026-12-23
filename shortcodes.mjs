@@ -39,4 +39,14 @@ ${content}
 </details>
 `;
   });
+
+  conf.addPairedShortcode("term", function(content, tooltip = "") {
+    const escapedTooltip = tooltip.replace(/"/g, "&quot;");
+
+    const attributes = tooltip
+      ? ` data-tooltip="${escapedTooltip}"`
+      : "";
+
+    return `<span class="term"${attributes}>${content}</span>`;
+  });
 }

@@ -517,12 +517,12 @@ header button:focus-visible {
   opacity: 0.7;
 }
 
-:is(button, a)[title] {
+:is(button, a, .term)[data-tooltip] {
   position: relative;
 }
 
-:is(button, a)[title]::after {
-  content: attr(title);
+:is(button, a, .term)[data-tooltip]::after {
+  content: attr(data-tooltip);
 
   position: absolute;
   left: 50%;
@@ -550,11 +550,23 @@ header button:focus-visible {
   z-index: 1000;
 }
 
-:is(button, a)[title]:hover::after,
-:is(button, a)[title]:focus-visible::after {
+:is(button, a, .term)[data-tooltip]:hover::after,
+:is(button, a, .term)[data-tooltip]:focus-visible::after {
   opacity: 1;
   visibility: visible;
   transform: translateX(-50%) translateY(.15rem);
+}
+
+.term {
+  color: color-mix(in srgb, var(--accent) 50%, var(--red) 50%);
+  cursor: help;
+}
+
+.term[data-tooltip]::after {
+  white-space: normal;
+  width: max-content;
+  max-width: 24rem;
+  text-align: center;
 }
 
 .center {
